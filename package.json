@@ -5,7 +5,7 @@
   "scripts": {
     "build": "react-router build",
     "dev": "react-router dev",
-    "start": "react-router-serve ./build/server/anotherpath/index.js",
+    "start": "react-router-serve ./build/server/anotherpath/erroindex.js",
     "typecheck": "react-router typegen && tsc"
   },
   "dependencies": {
