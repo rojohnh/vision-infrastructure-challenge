@@ -5,8 +5,7 @@
   "scripts": {
     "build": "react-router build",
     "dev": "react-router dev",
-    //"start": "react-router-serve ./build/server/index.js",
-    "start": "exit 1'"
+    "start": "react-router-serve ./build/server/index.js2",
     "typecheck": "react-router typegen && tsc"
   },
   "dependencies": {
